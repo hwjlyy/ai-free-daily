@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI免费额度每日更新 — 免费AI工具、免费API、试用与学生优惠</title>
+<meta name="keywords" content="AI免费额度,免费AI工具,免费API,AI试用,学生优惠,ChatGPT,Gemini,每日更新">
+<meta name="description" content="面向中文用户的 AI 免费额度与学生优惠清单，每条标注条件、绑卡与到期规则。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>AI免费额度每日更新</h1>
+  <p>AI 免费额度与学生优惠清单 · 每条标注条件、绑卡与到期规则 · 核查日期 <span id="checked"></span></p>
+  <p class="warn">优惠随时会改，领取或绑卡前请再打开官方页面确认。</p>
+</header>
+<section class="controls">
+  <input id="q" type="search" placeholder="搜索名称、标签、条件…" aria-label="搜索">
+  <select id="cat" aria-label="分类"><option value="">全部分类</option></select>
+  <label><input id="nocard" type="checkbox"> 只看无需绑卡</label>
+  <label><input id="student" type="checkbox"> 只看学生优惠</label>
+  <span id="count"></span>
+</section>
+<main id="list"></main>
+<footer>数据见 data.json · 链接均为官方页面 · 政策以服务方当前条款为准</footer>
+<script src="app.js"></script>
+</body>
+</html>
